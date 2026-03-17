@@ -9,8 +9,6 @@ html, body {
 }
 
 html {
-    min-width: 2500px;
-    max-width: 2500px;
     position: relative;
     display: table;
     margin: auto;
@@ -72,25 +70,26 @@ a.button {
 }
 
 .gallery-img {
-  position: relative;
-  border: 10px solid #241a3c;
-  border-radius: 30px;
-  margin: 15px auto;
-  padding: 10px;
-  width: 600px;
-  min-width: 300px;
+    position: relative;
+    border: 10px solid #241a3c;
+    border-radius: 30px;
+    margin: 15px auto;
+    padding: 10px;
+    width: 600px;
+    min-width: 200px;
+    max-width: 500px;
 }
 
 .gallery-text {
-  position: absolute;
-  bottom: 20px;
-  right: 20px;
-  background-color: #241a3c;
-  color: white;
-  padding-left: 20px;
-  padding-right: 20px;
-  border: 5px solid #241a3c;
-  border-radius: 30px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: #241a3c;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 5px solid #241a3c;
+    border-radius: 30px;
 }
 
 .social-container {
@@ -103,8 +102,8 @@ a.button {
 }
 
 img.social-img {
-float: left;
-margin-right: 10px;
+    float: left;
+    margin-right: 10px;
 }
 
 .page-body {
