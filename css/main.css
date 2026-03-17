@@ -1,0 +1,133 @@
+#banner-image {
+    margin: auto;
+    width: 1200px;
+    display: block;
+}
+
+html, body {
+    height: 100%;
+}
+
+html {
+    min-width: 2500px;
+    max-width: 2500px;
+    position: relative;
+    display: table;
+    margin: auto;
+}
+body {
+    background-color: #846ac3;
+    color: #241a3c;
+    margin: 0px 20px 20px;
+    font-size: 24px;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+nav {
+    background-color: #241a3c;
+    font-size: 36px;
+    text-align: center;
+    border-radius: 30px;
+    margin: auto;
+    width: 1200px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: #c3b2de;
+}
+
+a:link {
+    color: #c3b2de;
+}
+
+a:hover {
+    color: #c3b2de;
+    background-color: #56457f;
+}
+
+a:active {
+    color: #c3b2de;
+    background-color: #3467a2;
+}
+
+a.nav-link {
+    margin: 0px 15px;
+    padding: 0px 15px;
+    font-size: 36px;
+}
+
+a.button {
+    padding: 1px 6px;
+    border: 1px outset #241a3c;
+    border-radius: 3px;
+    color: #c3b2de;
+    background-color: #56457f;
+    text-decoration: none;
+    font-size: 42px;
+}
+
+.gallery-img {
+  position: relative;
+  border: 10px solid #241a3c;
+  border-radius: 30px;
+  margin: 15px auto;
+  padding: 10px;
+  width: 600px;
+  min-width: 300px;
+}
+
+.gallery-text {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: #241a3c;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: 5px solid #241a3c;
+  border-radius: 30px;
+}
+
+.social-container {
+    margin-top: 30px;
+    padding-bottom: 10px;
+    padding-top: 15px;
+    border-top: 5px solid #554383;
+    border-bottom: 5px solid #554383;
+    border-radius: 10px;
+}
+
+img.social-img {
+float: left;
+margin-right: 10px;
+}
+
+.page-body {
+    border: 5px solid #241a3c;
+    border-radius: 30px;
+    padding: 15px 250px;
+    margin: 10px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 75px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+hr {
+    color: #241a3c;
+}
+
+li {
+    margin: 15px 0px;
+}
